@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t d">
+<title id="t">Tillwright: a till built never to lose a payment</title>
+<desc id="d">A receipt prints from a till: Matcha Latte, Caramel Frappé and Hazelnut Latte, a 100-point loyalty reward, ₹550 paid by UPI, and the customer's points after the bill.</desc>
+<style>
+  .eyebrow { font: 600 15px -apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif; letter-spacing: 0.14em; fill: #2997ff; }
+  .h1 { font: 700 56px -apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif; letter-spacing: -0.02em; fill: #f5f5f7; }
+  .sub { font: 400 20px -apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif; fill: #86868b; }
+  .chip { fill: #1d1d1f; stroke: #424245; }
+  .chipt { font: 500 14px -apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif; fill: #f5f5f7; }
+  .r { font: 500 12.5px ui-monospace,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; fill: #1d1d1f; }
+  .r.w { font: 800 19px -apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif; letter-spacing: 0.12em; }
+  .r.b { font-weight: 800; font-size: 14px; }
+  .r.g { fill: #1d8a3a; }
+  .rule { stroke: #1d1d1f; stroke-dasharray: 3 3; opacity: 0.5; }
+  .feed { animation: feed 10s steps(36, end) infinite; }
+  .led { animation: led 10s linear infinite; }
+  .paid { animation: paid 10s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes feed {
+    0% { transform: translateY(258px); opacity: 1; }
+    34% { transform: translateY(0); opacity: 1; }
+    88% { transform: translateY(0); opacity: 1; }
+    96%, 100% { transform: translateY(0); opacity: 0; }
+  }
+  @keyframes led {
+    0%, 33% { fill: #2997ff; }
+    34%, 100% { fill: #30d158; }
+  }
+  @keyframes paid {
+    0%, 36% { opacity: 0; transform: scale(0.8); }
+    40%, 88% { opacity: 1; transform: scale(1); }
+    96%, 100% { opacity: 0; transform: scale(1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .feed, .led, .paid { animation: none; }
+  }
+</style>
+<defs>
+  <clipPath id="above"><rect x="0" y="0" width="1200" height="392"/></clipPath>
+  <filter id="lift" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.18"/></filter>
+</defs>
+<rect width="1200" height="500" fill="#000000"/>
+<text x="72" y="140" class="eyebrow">TILLWRIGHT</text>
+<text x="72" y="206" class="h1">Built never to</text>
+<text x="72" y="270" class="h1">lose a payment.</text>
+<text x="72" y="320" class="sub">A native Android point of sale for card terminals.</text>
+<text x="72" y="350" class="sub">Odoo keeps the books, the stock and the loyalty points.</text>
+<g>
+  <rect x="72" y="386" width="154" height="30" rx="15" class="chip"/>
+  <text x="149.0" y="406" text-anchor="middle" class="chipt">Kotlin · Compose</text>
+  <rect x="236" y="386" width="83" height="30" rx="15" class="chip"/>
+  <text x="277.5" y="406" text-anchor="middle" class="chipt">Odoo 19</text>
+  <rect x="329" y="386" width="162" height="30" rx="15" class="chip"/>
+  <text x="410.0" y="406" text-anchor="middle" class="chipt">Card · UPI · Cash</text>
+  <rect x="501" y="386" width="139" height="30" rx="15" class="chip"/>
+  <text x="570.5" y="406" text-anchor="middle" class="chipt">Loyalty points</text>
+</g>
+<g clip-path="url(#above)">
+  <g class="feed">
+    <rect x="812" y="140" width="260" height="252" rx="3" fill="#fbfbfd" filter="url(#lift)"/>
+    <g transform="translate(0 140)">
+    <text x="942.0" y="30" text-anchor="middle" class="r w">TILLWRIGHT</text>
+    <text x="942.0" y="52" text-anchor="middle" class="r">Demo store · Bill 0015</text>
+    <line x1="826" x2="1058" y1="64" y2="64" class="rule"/>
+    <text x="826" y="80" class="r">1 × Matcha Latte</text>
+    <text x="1058" y="80" text-anchor="end" class="r">220.00</text>
+    <text x="826" y="98" class="r">1 × Caramel Frappé</text>
+    <text x="1058" y="98" text-anchor="end" class="r">240.00</text>
+    <text x="826" y="116" class="r">1 × Hazelnut Latte</text>
+    <text x="1058" y="116" text-anchor="end" class="r">190.00</text>
+    <text x="826" y="134" class="r g">Reward · 100 points</text>
+    <text x="1058" y="134" text-anchor="end" class="r g">−100.00</text>
+    <line x1="826" x2="1058" y1="146" y2="146" class="rule"/>
+    <text x="826" y="162" class="r b">TOTAL</text>
+    <text x="1058" y="162" text-anchor="end" class="r b">₹550.00</text>
+    <text x="826" y="180" class="r">Paid via UPI ✓</text>
+    <text x="1058" y="180" text-anchor="end" class="r">550.00</text>
+    <line x1="826" x2="1058" y1="192" y2="192" class="rule"/>
+    <text x="942.0" y="208" text-anchor="middle" class="r">LOYALTY POINTS</text>
+    <text x="826" y="226" class="r">46 + 65 − 100</text>
+    <text x="1058" y="226" text-anchor="end" class="r">= 11</text>
+    </g>
+  </g>
+</g>
+<rect x="752" y="384" width="380" height="86" rx="22" fill="#1d1d1f" stroke="#424245"/>
+<rect x="806" y="389" width="272" height="6" rx="3" fill="#000000"/>
+<circle class="led" cx="1100" cy="430" r="5" fill="#30d158"/>
+<g class="paid">
+  <rect x="772" y="412" width="112" height="36" rx="18" fill="#30d158"/>
+  <text x="828" y="436" text-anchor="middle" style="font: 700 15px -apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif; fill: #000000;">✓ Paid</text>
+</g>
+</svg>
