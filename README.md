@@ -83,7 +83,7 @@ devices, two totals typed by hand, and every so often a payment that existed on 
 
 The obvious fix, opening Odoo's web POS on the terminal itself, did not work. The terminals run Android 7.1,
 whose built-in browser is years too old for Odoo 19's point of sale, and the vendor does not allow a newer one.
-The payment terminal's App-to-App SDK only talks to a native Android app anyway.
+The payment terminal's SDK only talks to a native Android app anyway.
 
 So the till became a native app: **Kotlin, Jetpack Compose, coroutines, Room**, on the terminal's own screen,
 talking to Odoo over its JSON-2 API and to the terminal's payment app through the SDK.
@@ -114,7 +114,7 @@ flowchart LR
   VM --> LY[Loyalty<br/>Odoo programs]
   VM --> OS[Order sync + outbox]
   PC --> GW[PaymentGateway]
-  GW -->|App-to-App SDK| T[(Terminal payment app)]
+  GW -->|terminal SDK| T[(Terminal payment app)]
   PR --> OC[Odoo JSON-2 client<br/>lanes · pacing · 429]
   LY --> OC
   OS --> OC

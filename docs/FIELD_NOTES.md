@@ -8,7 +8,7 @@ reason the code looks the way it does.
 **Seen:** Odoo's web point of sale would not run on the terminal.
 **Cause:** the terminals run Android 7.1. Its system WebView is far older than what Odoo 19's POS needs, and the
 terminal vendor does not allow it to be updated or another browser to be installed.
-**Fix:** a native Kotlin app. It also had to be native anyway: the payment SDK's App-to-App mode only talks to an
+**Fix:** a native Kotlin app. It also had to be native anyway: the payment SDK only talks to an
 installed Android app with a registered package name.
 **Kept fixed by:** the decision record. Nobody re-proposes a WebView wrapper without new facts.
 
