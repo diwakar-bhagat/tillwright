@@ -21,7 +21,7 @@ screen, printing, settling), it answered with a "busy" code, and the till read t
 and on the follow-up status check.
 **Fix:** "busy" is unknown, never a decline, on every path: the sale, the status checks, after a restart, late
 answers. UPI keeps asking for a fixed window, measured in time; then the payment waits on a bar for the cashier.
-This repo's core does it; in the production app the fix ships in the next release.
+This repo's core does it.
 **Kept fixed by:** `busy is never a decline` and `busy for the whole window ends unknown` in
 `PaymentCoordinatorTest`.
 
