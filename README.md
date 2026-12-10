@@ -20,8 +20,8 @@
 
 **Tillwright is a native Android point of sale that runs on the card terminal itself**, with Odoo as the system
 of record. One device at the counter: the cashier rings up the bill, the customer pays by card, UPI or cash on
-the same terminal, loyalty points come off and go on, and the receipt prints. Built and run in production by
-[Diwakar Bhagat](https://diwakarbhagat.com) for a multi-store retail and café chain in India.
+the same terminal, loyalty points come off and go on, and the receipt prints. Built by
+[Diwakar Bhagat](https://diwakarbhagat.com).
 
 **What is in this repo:** an independent rewrite of the till's core, written fresh for this page: the payment
 state machine, the loyalty rules, the order Odoo receives and the outbox, with 24 tests. The production app
